@@ -1,0 +1,133 @@
+* {
+    font-family: 'Osvald', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    height: 100vh;
+    width: 100vw;
+}
+
+.container-left {
+    width: 60%;
+    margin-top: 15%;
+    padding-left: 100px;
+    
+}
+
+.container-right {
+    background-color: rgb(93,93,125,0.16);
+    height: 100vh;
+    width: 40%;
+    
+
+}
+
+img {
+    position: relative;
+}
+
+header {
+    cursor: pointer;
+    margin: 10px 0 0 20px;
+    color: #5d5d7d;
+    width: 368px;
+}
+
+p {
+    font-weight: 400;
+    font-size: 25px;
+    line-height: 30px;
+    color: #5d5d7d;
+    opacity: 0.6;
+    margin: 15px 0;
+    width: 540px;
+}
+
+button {
+    width: 80px;
+    height: 35px;
+    background-color: #9499EA;
+    box-shadow: 0px 10px 24px rgba(148, 153, 234, 0.079959);
+    font-size: 15px;
+    line-height: 15px;
+    text-align: center;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+button:active {
+    opacity: 0.5;
+}
+
+a {
+    font-size: 20px;
+    line-height: 30px;
+    color: #5d5d7d;
+    margin-right: 12px;
+    }
+
+    a:hover {
+        opacity: 0.4;
+    }
+
+    a:active {
+        opacity: 0.8;
+    }
+    h1 {
+
+        color: #5d5d7d;
+    }
+
+    @media screen and (max-width: 1028px) {
+        .container-left {
+            width: 100%;
+            height: 50%;
+            padding: 0;
+            margin: 0;
+        }
+
+        .container-right {
+            height: auto;
+            width: 100%;
+            position: static;
+        }
+
+        header {
+            display: none;
+        }
+    }
+
+    h1 {
+        font-size: 36px;
+        line-height: 52px;
+        width: auto;
+        margin: 58px 50px 0 50px;
+        text-align: center;
+    }
+
+    p {
+        margin: 15px 40px;
+        width: auto;
+        text-align: center;
+        font-size: 14px;
+        line-height: 24px;
+    }
+
+    button {
+        margin: 0 auto;
+        display: block;
+    }
+
+    img {
+        position: static;
+        max-width: 90%;
+    }
